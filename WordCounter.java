@@ -1,6 +1,6 @@
 import java.util.HashMap;
 import java.util.HashSet;
-
+import java.util.Set;
 /**
  * Keep a record of how many times each word was entered by users.
  * 
@@ -31,4 +31,12 @@ public class WordCounter
             counts.put(word, counter + 1);
         }
     }
-}
+    public void printWordCounts(){
+        System.out.println("---Word Usage Counts---");
+        Set<String> words = counts.keySet();
+        for(String word : words){
+            System.out.println("'" + word + "' apears" + counts.get(word));
+        }
+        System.out.println("------------------");
+        }
+    }

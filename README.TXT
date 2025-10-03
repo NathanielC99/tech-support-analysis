@@ -22,6 +22,11 @@ quality of many software companies' technical support advice...  ;-)
 
 To start this program, create a SupportSystem object and execute the "start" 
 method.
+**Answer**
+43.If it the key given doesn't have a value or is maped to null, give it the new value and return null, else return 
+the value already stored.
+46.It looks to be acurate, it is complete and I did not find any errors.
+47.It allows for the the functiong to be more clear on what it does without having to read all the code.
 
 Then start describing your problem by typing in the terminal window.
 
